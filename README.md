@@ -193,5 +193,5 @@ This project demonstrates:
 - Postman
 
 ---
-## Suport
+## Support
 If you like this project, please consider giving it a Star on GitHub.
